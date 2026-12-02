@@ -1,0 +1,11 @@
+{
+  "name": "2026",
+  "private": true,
+  "type": "module",
+  "author": "Kate Miháliková <kate@katemihalikova.cz>",
+  "license": "MIT",
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
